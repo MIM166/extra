@@ -1,0 +1,9 @@
+number = 3921
+print('Number is {:.3f}'.format(number))
+print('Number is {:,}'.format(number))
+print('Number is {:o}'.format(number))
+print('Number is {:X}'.format(number))
+print('Number is {:x}'.format(number))
+print('Number is {:b}'.format(number))
+print('Number is {:e}'.format(number))
+print('Number is {:E}'.format(number))

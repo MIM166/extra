@@ -1,0 +1,11 @@
+buet = "onek pera dei"
+print(len(buet))
+print(buet.capitalize())
+print(buet.upper())
+print(buet.lower())
+print(buet.find("ek"))
+print(buet.isdigit())
+print(buet.isalpha())
+print(buet.count("e"))
+print(buet.replace("e","u"))
+print(buet*3)
