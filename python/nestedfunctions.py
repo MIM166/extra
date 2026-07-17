@@ -1,0 +1,1 @@
+print(round(abs(float(input('what is you cg ?: ')))))
